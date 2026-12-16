@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>I'm Sorry ♡</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: #f8dce7;
+  font-family: Georgia, serif;
+  color: #85586b;
+}
+
+.card {
+  width: 100%;
+  max-width: 500px;
+  padding: 40px 25px;
+  background: #fff9fb;
+  border-radius: 24px;
+  text-align: center;
+  box-shadow: 0 10px 35px #d9aaba55;
+}
+
+h1 {
+  color: #bd718f;
+  font-size: 45px;
+  font-weight: normal;
+}
+
+h2 {
+  color: #c47d98;
+  font-weight: normal;
+}
+
+p {
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.line {
+  height: 1px;
+  background: #f0d2dd;
+  margin: 25px;
+}
+
+.special {
+  color: #bd718f;
+  font-style: italic;
+  font-size: 20px;
+}
+
+button {
+  background: #eebdce;
+  color: #75495c;
+  border: none;
+  border-radius: 30px;
+  padding: 14px 22px;
+  font-size: 15px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+#extra {
+  display: none;
+  background: #fff0f5;
+  padding: 15px;
+  border-radius: 15px;
+  margin-top: 20px;
+}
+
+footer {
+  margin-top: 25px;
+  color: #c79aaa;
+  font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+  <h1>I'm Sorry ♡</h1>
+
+  <h2>To my favorite person</h2>
+
+  <p>
+    You meant a lot to me, and you still do.
+  </p>
+
+  <div class="line"></div>
+
+  <p>
+    I hope you know how much you mean to me.
+  </p>
+
+  <p>
+    I never wanted to hurt you or make you feel unappreciated.
+  </p>
+
+  <p>
+    You're one of the most important people in my life,
+    and I'm truly sorry.
+  </p>
+
+  <p class="special">
+    Our friendship means more to me than you know. ♡
+  </p>
+
+  <button onclick="showMessage()">
+    Open one more little message ♡
+  </button>
+
+  <div id="extra">
+    <p>
+      Thank you for being you.
+      I hope we can talk when you're ready.
+      You matter to me, always. ♡
+    </p>
+  </div>
+
+  <footer>
+    made with care ♡
+  </footer>
+
+</div>
+
+<script>
+function showMessage() {
+  document.getElementById("extra").style.display = "block";
+}
+</script>
+
+</body>
+</html>
